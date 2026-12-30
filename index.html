@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria's Cookie Box</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 16px;
+      background: #fff0f5;
+    }
+  </style>
+</head>
+<body>
+
+<div id="maria-recipes" class="recipe-site">
+  <style>
+    #maria-recipes{font-family:Georgia,serif;background:#fff8fa;color:#563442;border-radius:20px;padding:22px;max-width:900px;margin:auto}
+    #maria-recipes *{box-sizing:border-box}
+    #maria-recipes .hero{text-align:center;background:linear-gradient(135deg,#fbd5e3,#fff0f5);padding:38px 16px;border-radius:18px}
+    #maria-recipes h1{font-size:clamp(27px,6vw,43px);margin:8px 0;color:#9d3d67}
+    #maria-recipes h2{font-size:25px;color:#963f64;margin:0 0 10px}
+    #maria-recipes h3{font-size:17px;color:#934363;margin:20px 0 8px}
+    #maria-recipes p{line-height:1.6}
+    #maria-recipes .subtitle{font-style:italic}
+    #maria-recipes .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:22px 0}
+    #maria-recipes .tile{background:white;border:1px solid #f2c5d4;border-radius:15px;padding:18px;text-align:center;cursor:pointer;color:#693a50;font:inherit;box-shadow:0 3px 9px #9d3d6710}
+    #maria-recipes .tile:hover,#maria-recipes .tile:focus-visible{background:#ffe8f0;outline:2px solid #d4789c}
+    #maria-recipes .emoji{font-size:38px;display:block;margin-bottom:9px}
+    #maria-recipes .recipe{background:white;border:1px solid #f1d2de;border-radius:17px;padding:22px;margin:22px 0;scroll-margin-top:16px}
+    #maria-recipes ul,#maria-recipes ol{padding-left:24px;line-height:1.8}
+    #maria-recipes li{padding-bottom:3px}
+    #maria-recipes .badge{display:inline-block;background:#ffe4ee;border-radius:30px;padding:6px 13px;font-size:13px;margin-bottom:14px}
+    #maria-recipes .note{background:#fff1f5;border-left:4px solid #d4789c;padding:11px 14px;border-radius:5px;font-size:14px}
+    #maria-recipes .actions{text-align:center;margin:25px 0}
+    #maria-recipes .print{border:0;background:#a74570;color:white;padding:13px 25px;border-radius:25px;font:inherit;cursor:pointer}
+    #maria-recipes footer{text-align:center;padding:25px;color:#985b76;font-style:italic}
+    @media(max-width:480px){#maria-recipes .grid{grid-template-columns:1fr}#maria-recipes{padding:12px}#maria-recipes .recipe{padding:16px}}
+    @media print{#maria-recipes .grid,#maria-recipes .actions{display:none}#maria-recipes .recipe{break-inside:avoid}}
+  </style>
+
+  <header class="hero">
+    <div style="font-size:40px">🍪 🩷 🍪</div>
+    <h1>Maria's Cookie Box</h1>
+    <p class="subtitle">A little something sweet, made with love.</p>
+    <p>Four homemade treats and the recipes to make them yourself!</p>
+  </header>
+
+  <nav class="grid" aria-label="Choose a recipe">
+    <button type="button" class="tile" data-target="heart"><span class="emoji">🩷</span><strong>Chocolate Chip Cookie Cake Hearts</strong><br><small>Pink vanilla buttercream</small></button>
+    <button type="button" class="tile" data-target="grinch"><span class="emoji">💚</span><strong>Raspberry Heart Thumbprints</strong><br><small>Green shortbread-style cookies</small></button>
+    <button type="button" class="tile" data-target="cinnamon"><span class="emoji">🍥</span><strong>Cinnamon Roll Cookies</strong><br><small>Sweet cinnamon swirls and glaze</small></button>
+    <button type="button" class="tile" data-target="peppermint"><span class="emoji">🍫</span><strong>Peppermint Cocoa Cookies</strong><br><small>White chocolate and candy cane</small></button>
+  </nav>
+
+  <section class="recipe" id="heart">
+    <span class="badge">350°F · Cookie cake</span>
+    <h2>🩷 Chocolate Chip Cookie Cake Hearts</h2>
+    <p>Soft chocolate chip cookie cake cut into hearts and topped with fluffy pink buttercream.</p>
+    <h3>Cookie Cake Ingredients</h3>
+    <ul>
+      <li>¾ cup granulated sugar</li><li>¾ cup light brown sugar</li>
+      <li>1 cup (2 sticks) softened butter</li><li>2 eggs</li>
+      <li>1 tsp vanilla extract</li><li>1 tsp salt</li>
+      <li>1 tsp baking soda</li><li>2½ cups all-purpose flour</li>
+      <li>2 cups semisweet chocolate chips</li>
+    </ul>
+    <h3>Directions</h3>
+    <ol>
+      <li>Preheat oven to 350°F and line a baking pan with parchment.</li>
+      <li>Cream butter and both sugars until combined.</li>
+      <li>Add eggs one at a time, then vanilla.</li>
+      <li>Mix in salt, baking soda and flour just until combined.</li>
+      <li>Fold in chocolate chips.</li>
+      <li>Press evenly into the prepared pan.</li>
+      <li>Bake until edges are golden and center is set. Begin checking around 20–25 minutes; timing depends on pan size and thickness.</li>
+      <li>Cool completely and cut with a heart-shaped cookie cutter.</li>
+    </ol>
+    <h3>Pink Buttercream</h3>
+    <ul><li>½ cup softened butter</li><li>2 cups powdered sugar</li><li>1 tsp vanilla</li><li>1–2 Tbsp milk</li><li>Pink food coloring</li></ul>
+    <p>Beat butter until creamy. Gradually add powdered sugar, vanilla and enough milk to make a pipeable frosting. Tint pink and decorate cooled hearts.</p>
+    <p class="note">Yield depends on the pan and heart cutter size.</p>
+  </section>
+
+  <section class="recipe" id="grinch">
+    <span class="badge">350°F · Chill 30–60 minutes</span>
+    <h2>💚 Raspberry Heart Thumbprints</h2>
+    <h3>Ingredients (one batch)</h3>
+    <ul>
+      <li>½ cup (1 stick) softened butter</li><li>½ cup powdered sugar</li>
+      <li>1 egg yolk</li><li>1 cup all-purpose flour</li>
+      <li>1 tsp vanilla</li><li>Pinch of salt</li>
+      <li>Green food coloring</li><li>Raspberry jam</li>
+    </ul>
+    <h3>Directions</h3>
+    <ol>
+      <li>Cream butter and powdered sugar.</li>
+      <li>Mix in egg yolk, vanilla and green food coloring.</li>
+      <li>Add flour and salt, mixing until a dough forms.</li>
+      <li>Refrigerate for 30–60 minutes.</li>
+      <li>Roll into small balls and place on a parchment-lined baking sheet.</li>
+      <li>Press two angled indentations into each ball to form a heart.</li>
+      <li>Fill with a small amount of raspberry jam.</li>
+      <li>Bake at 350°F, checking around 10 minutes, until set.</li>
+      <li>Cool before serving.</li>
+    </ol>
+  </section>
+
+  <section class="recipe" id="cinnamon">
+    <span class="badge">350°F · Approximately 10–12 minutes</span>
+    <h2>🍥 Cinnamon Roll Cookies</h2>
+    <p>Easy cake mix cookies with a cinnamon-brown sugar swirl and vanilla glaze.</p>
+    <h3>Cookie Ingredients (one batch)</h3>
+    <ul>
+      <li>1 box yellow cake mix</li><li>2 eggs</li>
+      <li>⅓ cup olive oil or vegetable oil</li><li>1 tsp vanilla</li>
+    </ul>
+    <h3>Cinnamon Filling</h3>
+    <ul><li>¼ cup brown sugar</li><li>1 Tbsp ground cinnamon</li><li>2 Tbsp softened butter</li></ul>
+    <h3>Glaze</h3>
+    <ul><li>½ cup powdered sugar</li><li>1 Tbsp milk</li><li>½ tsp vanilla</li></ul>
+    <h3>Directions</h3>
+    <ol>
+      <li>Preheat oven to 350°F.</li>
+      <li>Mix cake mix, eggs, oil and vanilla into a thick dough.</li>
+      <li>Mix cinnamon filling ingredients into a paste.</li>
+      <li>Scoop dough onto parchment-lined baking sheets, leaving room to spread.</li>
+      <li>Add a small amount of cinnamon filling to each cookie and gently swirl into the top.</li>
+      <li>Bake 10–12 minutes or until edges are set.</li>
+      <li>Cool completely.</li>
+      <li>Whisk glaze ingredients together and drizzle over cookies.</li>
+    </ol>
+    <p class="note">The dough is naturally sticky! Scooping works better than trying to roll it out.</p>
+  </section>
+
+  <section class="recipe" id="peppermint">
+    <span class="badge">Chocolate · Peppermint</span>
+    <h2>🍫 Peppermint Cocoa Cookies</h2>
+    <h3>Ingredients (one batch)</h3>
+    <ul>
+      <li>½ cup (1 stick) unsalted butter, softened</li>
+      <li>½ cup granulated sugar</li><li>½ cup packed brown sugar</li>
+      <li>1 large egg</li><li>1 tsp vanilla</li>
+      <li>1 tsp peppermint extract</li><li>1 cup all-purpose flour</li>
+      <li>½ cup + 2 Tbsp unsweetened cocoa powder</li>
+      <li>1 tsp baking soda</li><li>2 tsp espresso powder or 1 Tbsp instant coffee granules</li>
+      <li>⅛ tsp salt</li><li>1 cup semisweet chocolate chips</li>
+      <li>8 oz white chocolate, chopped</li><li>3 large candy canes, crushed</li>
+    </ul>
+    <h3>Directions</h3>
+    <ol>
+      <li>Preheat oven to 350°F.</li>
+      <li>Cream butter and both sugars.</li>
+      <li>Beat in egg, vanilla and peppermint extract.</li>
+      <li>In another bowl, combine flour, cocoa, baking soda, espresso powder and salt.</li>
+      <li>Mix dry ingredients into wet ingredients, then fold in chocolate chips.</li>
+      <li>Scoop onto lined baking sheets, leaving space between cookies.</li>
+      <li>Bake until edges are set, beginning to check around 10 minutes.</li>
+      <li>Cool completely.</li>
+      <li>Melt white chocolate gently and dip or drizzle cookies.</li>
+      <li>Sprinkle with crushed candy canes before the chocolate sets.</li>
+    </ol>
+    <p class="note">The baking directions are adapted from the ingredient list you shared. Check doneness rather than relying only on the suggested time.</p>
+  </section>
+
+  <div class="actions"><button type="button" class="print">🖨️ Print Recipes</button></div>
+  <footer>Made with love, butter & a little extra sweetness. 🩷<br>Love, Maria</footer>
+
+  <script>
+    (() => {
+      const root = document.getElementById('maria-recipes');
+      root.querySelectorAll('[data-target]').forEach(button => {
+        button.addEventListener('click', () => {
+          root.querySelector('#' + button.dataset.target).scrollIntoView({behavior:'smooth',block:'start'});
+        });
+      });
+      root.querySelector('.print').addEventListener('click', () => window.print());
+    })();
+  </script>
+</div>
+
+</body>
+</html>
